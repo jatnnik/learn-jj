@@ -11,5 +11,10 @@
             "email": "8103530+jatnnik@users.noreply.github.com"
         }
     ],
-    "require": {}
+    "scripts": {
+        "format": "./vendor/bin/phpcbf"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^4.0"
+    }
 }
