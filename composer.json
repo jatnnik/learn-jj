@@ -1,0 +1,15 @@
+{
+    "name": "jannik/learn-jj",
+    "autoload": {
+        "psr-4": {
+            "Jannik\\LearnJj\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jannik Baranczyk",
+            "email": "8103530+jatnnik@users.noreply.github.com"
+        }
+    ],
+    "require": {}
+}
