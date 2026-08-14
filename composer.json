@@ -12,9 +12,9 @@
         }
     ],
     "scripts": {
-        "format": "./vendor/bin/phpcbf"
+        "lint": "./vendor/bin/pint"
     },
     "require-dev": {
-        "squizlabs/php_codesniffer": "^4.0"
+        "laravel/pint": "^1.30"
     }
 }
